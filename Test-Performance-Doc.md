@@ -152,7 +152,6 @@ Testing with peak load to determine whether the system resources are enough for 
 | Pattern | Profile | Test Duration(min) | Initial CR Count | Ramp Time up /down (sec) | Step Requests | Max CR Count |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 | All | 30 | 120 | 15/10 | 100 | 12000 |
-| --- | --- | --- | --- | --- | --- | --- |
 | 4 | All | 60 | 12000 | 15/10 | 100 | 60000 |
 | 5 | All | 30 | 60000 | 30/20 | 100 | 100000 |
 | 6 | All | 60 | 60000 | 30/20 | 100 | 100000 |
